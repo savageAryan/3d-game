@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bcikwgxngjhjl"]
+
+[ext_resource type="PackedScene" uid="uid://d2bnq3spgry35" path="res://scenes/player.tscn" id="1_nnsk1"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ecnma"]
+size = Vector3(50, 1, 50)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e5uuo"]
+albedo_color = Color(0, 0.26907012, 0, 1)
+
+[sub_resource type="QuadMesh" id="QuadMesh_rwgxs"]
+size = Vector2(50, 50)
+orientation = 1
+
+[node name="world" type="Node3D" unique_id=1227714644]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1810290968]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=980731728]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_ecnma")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1116359118]
+material_override = SubResource("StandardMaterial3D_e5uuo")
+mesh = SubResource("QuadMesh_rwgxs")
+
+[node name="player" parent="." unique_id=1128887384 instance=ExtResource("1_nnsk1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0148063, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=654353775]
+transform = Transform3D(0.7136289, 0.4877542, -0.5028218, 0.5575854, 0.039019167, 0.82920206, 0.42406642, -0.8721085, -0.24411945, -28.761145, 17.893723, 0)
