@@ -1,0 +1,50 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1798027190
+icon.svg::CompressedTexture2D::8482482719091472755::1797951116::1797951116::1::::<><><>0<>0<>9988a32797fb4e9d49e4437ec12fef2c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://addons/::1797951325
+::res://addons/godot_super-wakatime/::1797951326
+api_key_prompt.tscn::PackedScene::3919262858641749045::1797951325::0::1::::<><><>0<>0<><>::
+counter.tscn::PackedScene::6849360014225833986::1797951325::0::1::::<><><>0<>0<><>::
+godot_super-wakatime.gd::GDScript::6277149880384411866::1797951325::0::1::::<>EditorPlugin<><>0<>1<><>::
+plugin.cfg::TextFile::-1::1797951326::0::1::::<><><>0<>0<><>::
+README.md::TextFile::-1::1797951325::0::1::::<><><>0<>0<><>::
+utils.gd::GDScript::5251015809120159908::1797951326::0::1::::<>RefCounted<><>0<>0<><>::
+::res://assets/::1797951364
+::res://Assets Pack/::1798027154
+grass.glb::PackedScene::2441765317480060169::1798027120::1798027192::1::::<><><>0<>0<>765d25f6c51033a268c1af7ef76fb311<>res://.godot/imported/grass.glb-5411f00294ca052ef99a06da787f25ec.scn::
+pinetree.glb::PackedScene::1395319963772723832::1798027120::1798027192::1::::<><><>0<>0<>043a673a470c1ea8d68c47a7f59b3120<>res://.godot/imported/pinetree.glb-0e2f9a943acf8f551f9fb09883a2505e.scn::uid://brmtct2dii03y::::res://Assets Pack/pinetree_pine.png
+pinetree_pine.png::CompressedTexture2D::3605561792839454740::1798027143::1798027190::1::::<><><>0<>0<>5ab50fcfaf61cb361109795aa10b71bc<>res://.godot/imported/pinetree_pine.png-73304a96454efcdbb2ca64087c0ad6a3.s3tc.ctex::
+Sword.glb::PackedScene::3280469625391667792::1798027120::1798027192::1::::<><><>0<>0<>56ddbb0b99976d4a9362197b3b5ec9ae<>res://.godot/imported/Sword.glb-6de29954b50246719079fc11e1a072b2.scn::
+tavern.glb::PackedScene::544350889783252077::1798027120::1798027192::1::::<><><>0<>0<>2ebc99159ec7a3670cf83f891ed5faea<>res://.godot/imported/tavern.glb-32445785e032c40246cbff319f3e61c2.scn::
+::res://Assets Pack/Audio/::1798027142
+Ambiance.wav::AudioStreamWAV::3419920833304541874::1798027120::1798027191::1::::<><><>0<>0<>0953d873ae6d064749ce202450b67dfc<>res://.godot/imported/Ambiance.wav-04d51e497a51f411f32deb9ffae09343.sample::
+Sword swing.wav::AudioStreamWAV::480534872912587423::1798027120::1798027190::1::::<><><>0<>0<>3f7ff55425cdf8d76836c67182020774<>res://.godot/imported/Sword swing.wav-7d3c3e761da4b1547cf0b3758195f4f3.sample::
+::res://Assets Pack/CliffProps/::1798027153
+cliffProps1.glb::PackedScene::5441420832692842714::1798027120::1798027200::1::::<><><>0<>0<>36a426b64fb3dbc67ee30a828690dac8<>res://.godot/imported/cliffProps1.glb-4ce230519e5cf812892b15754786e68d.scn::
+cliffProps2.glb::PackedScene::1184010910084107061::1798027120::1798027200::1::::<><><>0<>0<>42571b77aadd69aff06b9fe942633c6a<>res://.godot/imported/cliffProps2.glb-93cff2d585484df8a57b975fb895233f.scn::
+cliffProps3.glb::PackedScene::8033326901595034976::1798027120::1798027199::1::::<><><>0<>0<>344b7c2c38c1034e61d822b1468ef2c5<>res://.godot/imported/cliffProps3.glb-e7f2bb9fe4bbe6163eed68001f9ee4c2.scn::
+cliffProps4.glb::PackedScene::1912713037023841306::1798027120::1798027199::1::::<><><>0<>0<>ed6ae7ad4c90439e936c3afc6b0a5236<>res://.godot/imported/cliffProps4.glb-30a3f112c3aa0862257d8c6230604f6a.scn::
+cliffProps5.glb::PackedScene::7275915018353856166::1798027120::1798027199::1::::<><><>0<>0<>f777afb613b1f42ae50fb7ca7348483b<>res://.godot/imported/cliffProps5.glb-e0214bd0bc4632b5453bbbd25d66b397.scn::
+::res://Assets Pack/enemy/::1798027154
+GobelinCavity.png::CompressedTexture2D::6788476465132029755::1798027120::1798027190::1::::<><><>0<>0<>83691373398f17f9d61f18e2b73e0239<>res://.godot/imported/GobelinCavity.png-190f1a3947e78fecbfc7c4e0110b1200.s3tc.ctex::
+GobelinColors.png::CompressedTexture2D::8844689507148384118::1798027120::1798027190::1::::<><><>0<>0<>eef94901db7e21333117a41ca912714e<>res://.godot/imported/GobelinColors.png-1450b344659ce996708fc75e5fe17e90.ctex::
+GobelinExport.blend::PackedScene::5258814265936462381::1798027120::1798027199::1::::<><><>0<>0<>9ec2dca552fbfa03cda78212bf804ae0<>res://.godot/imported/GobelinExport.blend-500312978dc4de0bf8c353d3e2c197ae.scn::uid://c3ynhlg3qx3id::::res://Assets Pack/enemy/GobelinCavity.png<>uid://c8wpgkkgaa8vd::::res://Assets Pack/enemy/GobelinNormals.png
+GobelinNormals.png::CompressedTexture2D::7135411528639709201::1798027120::1798027190::1::::<><><>0<>0<>1ccf4cd322726ed370ff32b9e8f49ae7<>res://.godot/imported/GobelinNormals.png-270daca6f1733cb95835f2759b826f7c.s3tc.ctex::
+::res://Assets Pack/sprites/::1798027140
+healthbarbacunder.png::CompressedTexture2D::4068123914461588190::1798027120::1798027190::1::::<><><>0<>0<>6656a89d0a901d3985502ec5dd7b62dc<>res://.godot/imported/healthbarbacunder.png-51749e1aeb6ee66862438da3cbc5cd01.ctex::
+healthbarover.png::CompressedTexture2D::1403494012480224072::1798027120::1798027190::1::::<><><>0<>0<>7740cf1f44e4dcbf8f1c436deeeb280c<>res://.godot/imported/healthbarover.png-b6c96c9abf104b3bde3cc77742afb8e6.ctex::
+::res://Assets Pack/tavernprops/::1798027144
+bottlePurp.glb::PackedScene::2540560331750561482::1798027120::1798027192::1::::<><><>0<>0<>421139cf964285e4ff4297e42b98264e<>res://.godot/imported/bottlePurp.glb-433b222bb82cfab1211120e64f8b8b4b.scn::
+bottleRed.glb::PackedScene::6402018576533088152::1798027120::1798027192::1::::<><><>0<>0<>900cd39eb6e40f171720ed1018a61e19<>res://.godot/imported/bottleRed.glb-77966cf238e71634799d6d98fe9ff25f.scn::
+counter.glb::PackedScene::1143068968365094230::1798027120::1798027192::1::::<><><>0<>0<>986f672b43c7499d42f892e5bacf74be<>res://.godot/imported/counter.glb-ed9cc419a6530fddc0f74938a31a3176.scn::
+crate.glb::PackedScene::5032813513312876674::1798027120::1798027192::1::::<><><>0<>0<>aa1a6f43f9919ca7fe4a729406e1c0be<>res://.godot/imported/crate.glb-ad45981f4b6a11c3b6419d8208c1e096.scn::
+door.glb::PackedScene::3707757458087724464::1798027120::1798027192::1::::<><><>0<>0<>8d31bdd97b887022ce65cb43d9cac221<>res://.godot/imported/door.glb-62c271a2a79f5d3e506a88ae194ccb58.scn::
+InteriorPack.glb::PackedScene::95939951486763311::1798027120::1798027191::1::::<><><>0<>0<>57b19c645bd774088ec6717ebc17c22e<>res://.godot/imported/InteriorPack.glb-be80d4f1a8373e2638cbbd4d70bec709.scn::
+stool.glb::PackedScene::2399698894974181314::1798027120::1798027192::1::::<><><>0<>0<>f5a8d27914aa9cfbd6356ddafc7f0226<>res://.godot/imported/stool.glb-6bef22e7c8627d3493249878698376c9.scn::
+storage.glb::PackedScene::2059045142773182488::1798027120::1798027192::1::::<><><>0<>0<>52a74505326220e7712a6d1b869f3b59<>res://.godot/imported/storage.glb-7b5f6856958a15f2456e24891e49fd38.scn::
+torch.glb::PackedScene::2167539494940360449::1798027120::1798027192::1::::<><><>0<>0<>4200859bdad91db016f9a8ff016dac13<>res://.godot/imported/torch.glb-53d215dec826654f8be2581ece3a84e7.scn::
+::res://scenes/::1798027190
+player.tscn::PackedScene::9057244599819209470::1798014150::0::1::::<><><>0<>0<><>::uid://bdqlhgibu46il::::res://scripts/player.gd
+world.tscn::PackedScene::2543960201664859489::1797953539::0::1::::<><><>0<>0<><>::uid://d2bnq3spgry35::::res://scenes/player.tscn
+::res://scripts/::1798014367
+player.gd::GDScript::2630697973721794271::1798014367::0::1::::<>CharacterBody3D<><>0<>0<><>::

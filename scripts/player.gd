@@ -5,9 +5,16 @@ extends CharacterBody3D
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 var senstivity = 0.003
+func _process(delta: float) -> void:
+	if Input.is_action_just_pressed("escape"):
+		get_tree().quit()
+func _ready() -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
-		pass
+		rotate_y(-event.relative.x * senstivity)
+		camera_3d.rotate_x(-event.relative.y * senstivity)
+		camera_3d.rotation.x = clamp(camera_3d.rotation.x, deg_to_rad(-60), deg_to_rad(70))
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
