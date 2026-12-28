@@ -1,21 +1,36 @@
 extends CharacterBody3D
 
-@onready var camera_3d: Camera3D = $Camera3D
+@onready var camera_3d = $Camera3D
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
 
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 var senstivity = 0.003
 func _process(delta: float) -> void:
+	attack()
 	if Input.is_action_just_pressed("escape"):
 		get_tree().quit()
 func _ready() -> void:
+	camera_3d.current = true
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+func attack():
+	if Input.is_action_just_pressed("leftclick"):
+		animation_player.play("swordswing")
 func _unhandled_input(event: InputEvent) -> void:
+	if Input.is_action_just_pressed("f5"):
+		if camera_3d == $Camera3D:
+			camera_3d = $head
+			$head/thirdpersoncam.current = true
+		else:
+			camera_3d = $Camera3D
+			camera_3d.current = true
 	if event is InputEventMouseMotion:
 		rotate_y(-event.relative.x * senstivity)
 		camera_3d.rotate_x(-event.relative.y * senstivity)
 		camera_3d.rotation.x = clamp(camera_3d.rotation.x, deg_to_rad(-60), deg_to_rad(70))
+
 func _physics_process(delta: float) -> void:
+	attack()
 	# Add the gravity.
 	if not is_on_floor():
 		velocity += get_gravity() * delta

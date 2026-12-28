@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d2bnq3spgry35"]
 
 [ext_resource type="Script" uid="uid://bdqlhgibu46il" path="res://scripts/player.gd" id="1_3vyb7"]
+[ext_resource type="PackedScene" uid="uid://bm0c4c5rn8d3u" path="res://Assets Pack/Sword.glb" id="2_g2els"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ecnma"]
 radius = 0.4
@@ -9,6 +10,66 @@ height = 1.8
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_q6jan"]
 radius = 0.4
 height = 1.8
+
+[sub_resource type="Animation" id="Animation_g2els"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D/swordpoint:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, -0.4484898, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D/swordpoint:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(0, 0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qhqgy"]
+resource_name = "swordswing"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera3D/swordpoint:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.43333334, 0.81),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -0.4484898, 0), Vector3(-0.12, 0.31, -0.18), Vector3(0.265, -0.458, -0.31), Vector3(0, -0.4484898, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Camera3D/swordpoint:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.21, 0.4, 0.81),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(-0.7417649, 0, 0), Vector3(0, 0, 0), Vector3(0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dqkch"]
+_data = {
+&"RESET": SubResource("Animation_g2els"),
+&"swordswing": SubResource("Animation_qhqgy")
+}
 
 [node name="player" type="CharacterBody3D" unique_id=1128887384]
 script = ExtResource("1_3vyb7")
@@ -21,3 +82,18 @@ shape = SubResource("CapsuleShape3D_q6jan")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1050469436]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4484898, 0)
+
+[node name="swordpoint" type="Node3D" parent="Camera3D" unique_id=1620832125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4484898, 0)
+
+[node name="Sword" parent="Camera3D/swordpoint" unique_id=519423401 instance=ExtResource("2_g2els")]
+transform = Transform3D(1, 0, 0, 0, -0.9123217, -0.40947428, 0, 0.40947428, -0.9123217, 0.6897521, 0.3677734, -0.7703743)
+
+[node name="head" type="Node3D" parent="." unique_id=1518905563]
+
+[node name="thirdpersoncam" type="Camera3D" parent="head" unique_id=1009584777]
+transform = Transform3D(1, 0, 0, 0, 0.9672081, 0.25398523, 0, -0.25398523, 0.9672081, 0, 1.4893613, 3.339962)
+fov = 48.583664
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1876774967]
+libraries/ = SubResource("AnimationLibrary_dqkch")

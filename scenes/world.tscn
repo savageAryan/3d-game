@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bcikwgxngjhjl"]
 
-[ext_resource type="ArrayMesh" uid="uid://dlps34rv5grs3" path="res://model/grass.res" id="1_7r4gi"]
+[ext_resource type="ArrayMesh" uid="uid://eepb67gesg5f" path="res://model/grass.res" id="1_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://d2bnq3spgry35" path="res://scenes/player.tscn" id="1_nnsk1"]
 [ext_resource type="PackedScene" uid="uid://h0xm530ktrgf" path="res://Assets Pack/tavern.glb" id="2_rwgxs"]
 [ext_resource type="PackedScene" uid="uid://cjr4n2p4kve6e" path="res://Assets Pack/CliffProps/cliffProps1.glb" id="3_k0juu"]
@@ -32,6 +32,15 @@ buffer = PackedFloat32Array(0.02172924, 0, -1.0007643, 5.397812, 0, 1.001, 0, 0,
 [sub_resource type="BoxShape3D" id="BoxShape3D_q6jan"]
 size = Vector3(1, 10.28, 50)
 
+[sub_resource type="Environment" id="Environment_ecnma"]
+background_mode = 1
+background_color = Color(0.4862745, 0.7058824, 0.8039216, 1)
+ssao_enabled = true
+sdfgi_enabled = true
+sdfgi_use_occlusion = true
+fog_enabled = true
+fog_light_color = Color(0.52675503, 0.5868971, 0.588296, 1)
+
 [node name="world" type="Node3D" unique_id=1227714644]
 
 [node name="plane" type="StaticBody3D" parent="." unique_id=1810290968]
@@ -53,7 +62,11 @@ multimesh = SubResource("MultiMesh_w7kh3")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0148063, 0)
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=654353775]
-transform = Transform3D(0.7136289, 0.4877542, -0.5028218, 0.5575854, 0.039019167, 0.82920206, 0.42406642, -0.8721085, -0.24411945, -28.761145, 17.893723, 0)
+transform = Transform3D(0.82049525, -0.5704774, 0.036648136, -0.089335024, -0.06463762, 0.993902, -0.56462985, -0.8187658, -0.10399846, -16.761145, 14.893723, 17)
+light_energy = 2.0
+light_indirect_energy = 2.0
+light_volumetric_fog_energy = 2.0
+shadow_enabled = true
 
 [node name="tavern" parent="." unique_id=1780236480 instance=ExtResource("2_rwgxs")]
 transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, -3.0246277, 0.008583084, 13.885065)
@@ -482,3 +495,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -19, 0, 16)
 
 [node name="tree15" parent="trees" unique_id=49073658 instance=ExtResource("8_4mrxx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 7)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=447233305]
+environment = SubResource("Environment_ecnma")
