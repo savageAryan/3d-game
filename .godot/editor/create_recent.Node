@@ -1,10 +1,14 @@
+CollisionShape3D
+Area3D
+CharacterBody3D
+Label
+TextureProgressBar
+CanvasLayer
 AnimationPlayer
 Node3D
 Camera3D
 WorldEnvironment
 MultiMeshInstance3D
-CollisionShape3D
 StaticBody3D
 DirectionalLight3D
 MeshInstance3D
-CharacterBody3D

@@ -2,7 +2,12 @@ extends CharacterBody3D
 
 @onready var camera_3d = $Camera3D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
+@onready var healthbar: TextureProgressBar = $hud/healthbar
+@onready var hp: Label = $hud/hp
+@onready var goldlabel: Label = $hud/goldlabel
 
+var current_health = 50.0
+var gold = 20
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 var senstivity = 0.003
@@ -10,7 +15,12 @@ func _process(delta: float) -> void:
 	attack()
 	if Input.is_action_just_pressed("escape"):
 		get_tree().quit()
+func health_uPDATE():
+	healthbar.value = current_health
+	goldlabel.text = str(gold)
+	hp.text = str(current_health)
 func _ready() -> void:
+	health_uPDATE()
 	camera_3d.current = true
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 func attack():

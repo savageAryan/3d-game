@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://bdqlhgibu46il" path="res://scripts/player.gd" id="1_3vyb7"]
 [ext_resource type="PackedScene" uid="uid://bm0c4c5rn8d3u" path="res://Assets Pack/Sword.glb" id="2_g2els"]
+[ext_resource type="Texture2D" uid="uid://bx7vn26rcm3ly" path="res://Assets Pack/sprites/healthbarbacunder.png" id="3_dqkch"]
+[ext_resource type="Texture2D" uid="uid://t84luty6hoe7" path="res://Assets Pack/sprites/healthbarover.png" id="4_qlg0r"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ecnma"]
 radius = 0.4
@@ -97,3 +99,28 @@ fov = 48.583664
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1876774967]
 libraries/ = SubResource("AnimationLibrary_dqkch")
+
+[node name="hud" type="CanvasLayer" parent="." unique_id=1148567008]
+
+[node name="healthbar" type="TextureProgressBar" parent="hud" unique_id=1293618403]
+offset_left = 26.0
+offset_top = 17.0
+offset_right = 265.0
+offset_bottom = 57.0
+max_value = 50.0
+value = 50.0
+texture_under = ExtResource("3_dqkch")
+texture_progress = ExtResource("4_qlg0r")
+
+[node name="hp" type="Label" parent="hud" unique_id=110790998]
+offset_left = 270.0
+offset_top = 12.0
+offset_right = 310.0
+offset_bottom = 35.0
+text = "00"
+
+[node name="goldlabel" type="Label" parent="hud" unique_id=382887356]
+offset_left = 1051.0
+offset_top = 591.0
+offset_right = 1091.0
+offset_bottom = 614.0
