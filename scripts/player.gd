@@ -5,12 +5,15 @@ extends CharacterBody3D
 @onready var healthbar: TextureProgressBar = $hud/healthbar
 @onready var hp: Label = $hud/hp
 @onready var goldlabel: Label = $hud/goldlabel
-
 var current_health = 50.0
 var gold = 20
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
+var target = []
+var damage = 10
 var senstivity = 0.003
+func player():
+	pass
 func _process(delta: float) -> void:
 	attack()
 	if Input.is_action_just_pressed("escape"):
@@ -38,8 +41,13 @@ func _unhandled_input(event: InputEvent) -> void:
 		rotate_y(-event.relative.x * senstivity)
 		camera_3d.rotate_x(-event.relative.y * senstivity)
 		camera_3d.rotation.x = clamp(camera_3d.rotation.x, deg_to_rad(-60), deg_to_rad(70))
-
+func deal_damage():
+	print("hit")
+	for enemies in target:
+		enemies.current_health -= damage
+		print("damage")
 func _physics_process(delta: float) -> void:
+	health_uPDATE()
 	attack()
 	# Add the gravity.
 	if not is_on_floor():
@@ -61,3 +69,15 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 
 	move_and_slide()
+
+
+func _on_attackzone_body_entered(body: Node3D) -> void:
+	if body.is_in_group("enemy"):
+		print("kill")
+		target.append(body)
+
+
+func _on_attackzone_body_exited(body: Node3D) -> void:
+	if body.is_in_group("enemy"):
+		print("nose")
+		target.erase(body)

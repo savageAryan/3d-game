@@ -1,5 +1,7 @@
 CollisionShape3D
 Area3D
+NavigationAgent3D
+NavigationRegion3D
 CharacterBody3D
 Label
 TextureProgressBar
@@ -10,5 +12,3 @@ Camera3D
 WorldEnvironment
 MultiMeshInstance3D
 StaticBody3D
-DirectionalLight3D
-MeshInstance3D

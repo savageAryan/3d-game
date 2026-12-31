@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1798639180
+::res://::1798716525
 icon.svg::CompressedTexture2D::8482482719091472755::1797951116::1797951116::1::::<><><>0<>0<>9988a32797fb4e9d49e4437ec12fef2c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://addons/::1797951325
 ::res://addons/godot_super-wakatime/::1797951326
@@ -25,7 +25,7 @@ cliffProps2.glb::PackedScene::1184010910084107061::1798027120::1798027200::1::::
 cliffProps3.glb::PackedScene::8033326901595034976::1798027120::1798027199::1::::<><><>0<>0<>344b7c2c38c1034e61d822b1468ef2c5<>res://.godot/imported/cliffProps3.glb-e7f2bb9fe4bbe6163eed68001f9ee4c2.scn::
 cliffProps4.glb::PackedScene::1912713037023841306::1798027120::1798027199::1::::<><><>0<>0<>ed6ae7ad4c90439e936c3afc6b0a5236<>res://.godot/imported/cliffProps4.glb-30a3f112c3aa0862257d8c6230604f6a.scn::
 cliffProps5.glb::PackedScene::7275915018353856166::1798027120::1798027199::1::::<><><>0<>0<>f777afb613b1f42ae50fb7ca7348483b<>res://.godot/imported/cliffProps5.glb-e0214bd0bc4632b5453bbbd25d66b397.scn::
-::res://Assets Pack/enemy/::1798027199
+::res://Assets Pack/enemy/::1798639437
 GobelinCavity.png::CompressedTexture2D::6788476465132029755::1798027120::1798027190::1::::<><><>0<>0<>83691373398f17f9d61f18e2b73e0239<>res://.godot/imported/GobelinCavity.png-190f1a3947e78fecbfc7c4e0110b1200.s3tc.ctex::
 GobelinColors.png::CompressedTexture2D::8844689507148384118::1798027120::1798639437::1::::<><><>0<>0<>4eb676f11cb4473dd6d7a99c75564033<>res://.godot/imported/GobelinColors.png-1450b344659ce996708fc75e5fe17e90.s3tc.ctex::
 GobelinExport.blend::PackedScene::5258814265936462381::1798027120::1798027199::1::::<><><>0<>0<>9ec2dca552fbfa03cda78212bf804ae0<>res://.godot/imported/GobelinExport.blend-500312978dc4de0bf8c353d3e2c197ae.scn::uid://c3ynhlg3qx3id::::res://Assets Pack/enemy/GobelinCavity.png<>uid://c8wpgkkgaa8vd::::res://Assets Pack/enemy/GobelinNormals.png
@@ -45,9 +45,11 @@ storage.glb::PackedScene::2059045142773182488::1798027120::1798027192::1::::<><>
 torch.glb::PackedScene::2167539494940360449::1798027120::1798027192::1::::<><><>0<>0<>4200859bdad91db016f9a8ff016dac13<>res://.godot/imported/torch.glb-53d215dec826654f8be2581ece3a84e7.scn::
 ::res://model/::1798385864
 grass.res::ArrayMesh::289927104190039593::1798385864::0::1::::<><><>0<>0<><>::
-::res://scenes/::1798639023
+::res://scenes/::1798641980
+enemy.tscn::PackedScene::4817541227396887328::1798641980::0::1::::<><><>0<>0<><>::uid://c3ynhlg3qx3id::::res://Assets Pack/enemy/GobelinCavity.png<>uid://dekp01c434gca::::res://scripts/enemy.gd<>uid://c8wpgkkgaa8vd::::res://Assets Pack/enemy/GobelinNormals.png<>uid://dyao0karda8ba::::res://Assets Pack/enemy/GobelinColors.png
 player.tscn::PackedScene::9057244599819209470::1798639023::0::1::::<><><>0<>0<><>::uid://bdqlhgibu46il::::res://scripts/player.gd<>uid://bm0c4c5rn8d3u::::res://Assets Pack/Sword.glb<>uid://bx7vn26rcm3ly::::res://Assets Pack/sprites/healthbarbacunder.png<>uid://t84luty6hoe7::::res://Assets Pack/sprites/healthbarover.png
 tree.tscn::PackedScene::5504344052932518317::1798031060::0::1::::<><><>0<>0<><>::uid://t45ylvqpxdae::::res://Assets Pack/pinetree.glb
 world.tscn::PackedScene::2543960201664859489::1798636279::0::1::::<><><>0<>0<><>::uid://eepb67gesg5f::::res://model/grass.res<>uid://d2bnq3spgry35::::res://scenes/player.tscn<>uid://h0xm530ktrgf::::res://Assets Pack/tavern.glb<>uid://cjr4n2p4kve6e::::res://Assets Pack/CliffProps/cliffProps1.glb<>uid://q4sqsvmv26gf::::res://Assets Pack/CliffProps/cliffProps2.glb<>uid://dmpnyq1bdupbs::::res://Assets Pack/CliffProps/cliffProps3.glb<>uid://2isdssgkfub7::::res://Assets Pack/CliffProps/cliffProps4.glb<>uid://dbwri0qanx6ba::::res://Assets Pack/CliffProps/cliffProps5.glb<>uid://ckol0ifuqe2of::::res://scenes/tree.tscn
-::res://scripts/::1798639023
+::res://scripts/::1798641980
+enemy.gd::GDScript::7461617972964053924::1798641980::0::1::::<>CharacterBody3D<><>0<>0<><>::
 player.gd::GDScript::2630697973721794271::1798639023::0::1::::<>CharacterBody3D<><>0<>0<><>::

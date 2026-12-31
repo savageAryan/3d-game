@@ -1,13 +1,21 @@
 extends CharacterBody3D
+@onready var navigation_agent_3d: NavigationAgent3D = $NavigationAgent3D
+@onready var animation_player: AnimationPlayer = $GobelinExport/AnimationPlayer
 
 enum states{chasing, dying, walking, idel, attacking}
 var state = states.idel
-func behaviour():
+var speed = 2.0
+var accr = 10.0
+var gravity = 9.8
+var current_health = 20
+var target = null
+var damage = 10.0
+func behaviour(delta):
 	match state:
 		states.attacking:
 			attacking()
 		states.chasing:
-			chasing()
+			chasing(delta)
 		states.dying:
 			dying()
 		states.idel:
@@ -15,39 +23,55 @@ func behaviour():
 		states.walking:
 			walking()
 func _process(delta: float) -> void:
-	behaviour()
+	if current_health <= 0:
+		state = states.dying
 func _physics_process(delta: float) -> void:
-	pass
-func chasing():
-	velocity = Vector3.ZERO
+	if not is_on_floor():
+		velocity.y -= gravity * delta
+	behaviour(delta)
+	move_and_slide()
+	
+func chasing(delta):
+	animation_player.play("Walk")
+	navigation_agent_3d.target_position = target.global_position
+	var direction = (navigation_agent_3d.get_next_path_position() - global_position)
+	direction.y = 0
+	direction = direction.normalized()
+	velocity = velocity.lerp(direction * speed , accr * delta)
+	look_at(Vector3(target.global_position.x, global_position.y, target.global_position.z),Vector3.UP,true)
+	move_and_slide()
 func walking():
-	velocity = Vector3.ZERO
+	animation_player.play("Walk")
 func idel():
-	velocity = Vector3.ZERO
+	animation_player.play("Idle")
 func dying():
 	velocity = Vector3.ZERO
+	animation_player.play("Die")
 func attacking():
-	velocity = Vector3.ZERO
-
+	animation_player.play("Punch")
+func dealdamage():
+	target.current_health -= damage
 func _on_attackarea_body_entered(body: Node3D) -> void:
-	if body.has_method("player"):
+	if body.is_in_group("player"):
 		state = states.attacking
-		print("hi")
+		
 
 
 func _on_attackarea_body_exited(body: Node3D) -> void:
-	if body.has_method("player"):
+	if body.is_in_group("player"):
 		state = states.chasing
-		print("bye")
+		
 
 
 func _on_chasearea_body_entered(body: Node3D) -> void:
-	if body.has_method("player"):
+	if body.is_in_group("player"):
+		target = body
 		state = states.chasing
-		print("unsafe")
+		
 
 
 func _on_chasearea_body_exited(body: Node3D) -> void:
-	if body.has_mothed("player"):
+	if body.is_in_group("player"):
+		target = null
 		state = states.idel
-		print("safe")
+		

@@ -1,4 +1,9 @@
-res://scenes/player.tscn
-res://scripts/player.gd
 res://scenes/enemy.tscn
+res://scripts/player.gd
+res://scenes/world.tscn
 res://scripts/enemy.gd
+res://scenes/player.tscn
+res://animations/Die.res
+res://animations/Idle.res
+res://animations/Punch.res
+res://animations/Walk.res

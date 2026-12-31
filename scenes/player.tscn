@@ -66,6 +66,20 @@ tracks/1/keys = {
 "update": 0,
 "values": [Vector3(0, 0, 0), Vector3(-0.7417649, 0, 0), Vector3(0, 0, 0), Vector3(0, 0, 0)]
 }
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.16666667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"deal_damage"
+}]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_dqkch"]
 _data = {
@@ -73,7 +87,10 @@ _data = {
 &"swordswing": SubResource("Animation_qhqgy")
 }
 
-[node name="player" type="CharacterBody3D" unique_id=1128887384]
+[sub_resource type="BoxShape3D" id="BoxShape3D_dqkch"]
+size = Vector3(1.5304794, 1.3604736, 1.7226563)
+
+[node name="player" type="CharacterBody3D" unique_id=1128887384 groups=["player"]]
 script = ExtResource("1_3vyb7")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1548208339]
@@ -124,3 +141,13 @@ offset_left = 1051.0
 offset_top = 591.0
 offset_right = 1091.0
 offset_bottom = 614.0
+
+[node name="attackzone" type="Area3D" parent="." unique_id=1103110841]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8199, 0, -1.3085597)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="attackzone" unique_id=2081644369]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8686562, 0.18023682, 0.020751953)
+shape = SubResource("BoxShape3D_dqkch")
+
+[connection signal="body_entered" from="attackzone" to="." method="_on_attackzone_body_entered"]
+[connection signal="body_exited" from="attackzone" to="." method="_on_attackzone_body_exited"]
