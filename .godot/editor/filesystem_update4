@@ -1,9 +1,9 @@
-res://scenes/enemy.tscn
-res://scripts/player.gd
+res://scripts/spawner.gd
+res://scenes/spawner.tscn
 res://scenes/world.tscn
 res://scripts/enemy.gd
 res://scenes/player.tscn
-res://animations/Die.res
-res://animations/Idle.res
-res://animations/Punch.res
-res://animations/Walk.res
+res://scenes/node_2d.tscn
+res://scripts/player.gd
+res://scenes/enemy.tscn
+res://scripts/color_rect.gd

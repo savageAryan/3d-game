@@ -3,13 +3,15 @@
 [ext_resource type="ArrayMesh" uid="uid://eepb67gesg5f" path="res://model/grass.res" id="1_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://d2bnq3spgry35" path="res://scenes/player.tscn" id="1_nnsk1"]
 [ext_resource type="PackedScene" uid="uid://h0xm530ktrgf" path="res://Assets Pack/tavern.glb" id="2_rwgxs"]
+[ext_resource type="PackedScene" uid="uid://6l0y31p5gsak" path="res://scenes/spawner.tscn" id="3_e3hyu"]
 [ext_resource type="PackedScene" uid="uid://cjr4n2p4kve6e" path="res://Assets Pack/CliffProps/cliffProps1.glb" id="3_k0juu"]
 [ext_resource type="PackedScene" uid="uid://q4sqsvmv26gf" path="res://Assets Pack/CliffProps/cliffProps2.glb" id="4_71j4m"]
 [ext_resource type="PackedScene" uid="uid://dmpnyq1bdupbs" path="res://Assets Pack/CliffProps/cliffProps3.glb" id="5_i7141"]
 [ext_resource type="PackedScene" uid="uid://2isdssgkfub7" path="res://Assets Pack/CliffProps/cliffProps4.glb" id="6_4mrxx"]
 [ext_resource type="PackedScene" uid="uid://dbwri0qanx6ba" path="res://Assets Pack/CliffProps/cliffProps5.glb" id="7_7r4gi"]
 [ext_resource type="PackedScene" uid="uid://ckol0ifuqe2of" path="res://scenes/tree.tscn" id="8_4mrxx"]
-[ext_resource type="PackedScene" uid="uid://cavwg2nh5ci8o" path="res://scenes/enemy.tscn" id="10_w7kh3"]
+[ext_resource type="Texture2D" uid="uid://bymj5fjebjq3u" path="res://assets/gold .png" id="11_e3hyu"]
+[ext_resource type="AudioStream" uid="uid://1qfdfk4fpxhu" path="res://assets/atlasaudio-cinematic-adventure-610029.mp3" id="12_q5onr"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ecnma"]
 size = Vector3(50, 1, 50)
@@ -46,6 +48,49 @@ sdfgi_use_occlusion = true
 fog_enabled = true
 fog_light_color = Color(0.52675503, 0.5868971, 0.588296, 1)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_e3hyu"]
+atlas = ExtResource("11_e3hyu")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_q5onr"]
+atlas = ExtResource("11_e3hyu")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jhx03"]
+atlas = ExtResource("11_e3hyu")
+region = Rect2(0, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o8fc1"]
+atlas = ExtResource("11_e3hyu")
+region = Rect2(48, 48, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xo05s"]
+atlas = ExtResource("11_e3hyu")
+region = Rect2(0, 96, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q6jan"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e3hyu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_q5onr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jhx03")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o8fc1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xo05s")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="world" type="Node3D" unique_id=1227714644]
 
 [node name="plane" type="StaticBody3D" parent="." unique_id=1810290968]
@@ -68,6 +113,12 @@ mesh = SubResource("QuadMesh_rwgxs")
 
 [node name="tavern" parent="plane/NavigationRegion3D" unique_id=1780236480 instance=ExtResource("2_rwgxs")]
 transform = Transform3D(-1, 0, 1.509958e-07, 0, 1, 0, -1.509958e-07, 0, -1, -3.0246277, 0.008583084, 13.885065)
+
+[node name="spawner" parent="plane" unique_id=1047801039 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 11)
+
+[node name="spawner2" parent="plane" unique_id=1324468281 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -6)
 
 [node name="player" parent="." unique_id=1128887384 instance=ExtResource("1_nnsk1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0148063, 0)
@@ -469,7 +520,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 0, -11)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -5)
 
 [node name="tree4" parent="trees" unique_id=138911730 instance=ExtResource("8_4mrxx")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 2, -18)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 2, -20)
 
 [node name="tree5" parent="trees" unique_id=1663815800 instance=ExtResource("8_4mrxx")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19, 0, -12)
@@ -507,8 +558,44 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17, 0, 7)
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=447233305]
 environment = SubResource("Environment_ecnma")
 
-[node name="enemy" parent="." unique_id=1410248217 instance=ExtResource("10_w7kh3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8, 0, -16)
+[node name="spawner" parent="." unique_id=1684283199 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13, 0, -17)
 
-[node name="enemy2" parent="." unique_id=2106330928 instance=ExtResource("10_w7kh3")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 11)
+[node name="spawner2" parent="." unique_id=1935478208 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12, 0, 18)
+
+[node name="spawner3" parent="." unique_id=1507294930 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13, 0, -16)
+
+[node name="spawner4" parent="." unique_id=1808249491 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 0, 2)
+
+[node name="spawner5" parent="." unique_id=12751894 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14, 0, -3)
+
+[node name="spawner6" parent="." unique_id=1778845767 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0, -17)
+
+[node name="spawner7" parent="." unique_id=2130098277 instance=ExtResource("3_e3hyu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 0, 13)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=719538334]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CanvasLayer" unique_id=1724231223]
+position = Vector2(1019, 596)
+sprite_frames = SubResource("SpriteFrames_q6jan")
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1720250183]
+visible = false
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.64902234, 0.1429632, 1.92523e-07, 0.5019608)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=561616669]
+stream = ExtResource("12_q5onr")
+volume_db = -21.518
+autoplay = true

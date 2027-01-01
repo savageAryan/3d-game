@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://its3rgpk3vy3"]
+
+[ext_resource type="Script" uid="uid://bch3d6635p1jf" path="res://scripts/color_rect.gd" id="1_4dvvg"]
+[ext_resource type="FontFile" uid="uid://cybteuyoh0vee" path="res://assets/LowresPixel-Regular.otf" id="2_rnjyy"]
+[ext_resource type="FontFile" uid="uid://cll0hryx73rvp" path="res://assets/CircusOrnate.ttf" id="3_rnjyy"]
+
+[node name="Node2D" type="Node2D" unique_id=1229749382]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1453012226]
+offset_right = 1150.0
+offset_bottom = 647.0
+color = Color(0.69803923, 0, 0.08235294, 0.41568628)
+script = ExtResource("1_4dvvg")
+
+[node name="Button" type="Button" parent="." unique_id=871682546]
+offset_left = 374.0
+offset_top = 306.0
+offset_right = 832.0
+offset_bottom = 424.0
+theme_override_fonts/font = ExtResource("2_rnjyy")
+theme_override_font_sizes/font_size = 34
+text = "PLAY AGAIN"
+
+[node name="Button2" type="Button" parent="." unique_id=582777221]
+offset_left = 374.0
+offset_top = 437.0
+offset_right = 832.0
+offset_bottom = 555.0
+theme_override_colors/font_color = Color(0.9999997, 0.38115788, 0.11843086, 1)
+theme_override_fonts/font = ExtResource("2_rnjyy")
+theme_override_font_sizes/font_size = 20
+text = "QUIT"
+
+[node name="Label" type="Label" parent="." unique_id=1333439760]
+offset_left = 31.000004
+offset_top = 177.0
+offset_right = 1509.0
+offset_bottom = 332.0
+scale = Vector2(0.74, 0.74)
+theme_override_colors/font_color = Color(0.65882355, 0.50980395, 0.5372549, 0.78431374)
+theme_override_fonts/font = ExtResource("3_rnjyy")
+theme_override_font_sizes/font_size = 94
+text = "You Just Died"
+
+[connection signal="pressed" from="Button" to="ColorRect" method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="ColorRect" method="_on_button_2_pressed"]

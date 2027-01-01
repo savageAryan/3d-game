@@ -4,6 +4,7 @@ extends CharacterBody3D
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var healthbar: TextureProgressBar = $hud/healthbar
 @onready var hp: Label = $hud/hp
+@onready var color_rect: ColorRect = $"../CanvasLayer/ColorRect"
 @onready var goldlabel: Label = $hud/goldlabel
 var current_health = 50.0
 var gold = 20
@@ -12,9 +13,16 @@ const JUMP_VELOCITY = 4.5
 var target = []
 var damage = 10
 var senstivity = 0.003
+func die():
+	color_rect.visible = true
+	var die_tween = get_tree().create_tween()
+	die_tween.tween_property(color_rect,"modulate",Color(0.78, 0.0, 0.0, 0.722),4)
+	animation_player.play("die")
 func player():
 	pass
 func _process(delta: float) -> void:
+	if current_health <= 0:
+		die()
 	attack()
 	if Input.is_action_just_pressed("escape"):
 		get_tree().quit()
@@ -44,6 +52,10 @@ func _unhandled_input(event: InputEvent) -> void:
 func deal_damage():
 	print("hit")
 	for enemies in target:
+		var direction = (enemies.global_position - global_position).normalized()
+		print(direction)
+		enemies.velocity.x += 20 * (-direction.x)
+		enemies.velocity.y += 5 
 		enemies.current_health -= damage
 		print("damage")
 func _physics_process(delta: float) -> void:
@@ -81,3 +93,5 @@ func _on_attackzone_body_exited(body: Node3D) -> void:
 	if body.is_in_group("enemy"):
 		print("nose")
 		target.erase(body)
+func dead():
+	get_tree().change_scene_to_file("res://scenes/node_2d.tscn")

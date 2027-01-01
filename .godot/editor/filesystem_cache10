@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1798716525
+::res://::1798815356
 icon.svg::CompressedTexture2D::8482482719091472755::1797951116::1797951116::1::::<><><>0<>0<>9988a32797fb4e9d49e4437ec12fef2c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
 ::res://addons/::1797951325
 ::res://addons/godot_super-wakatime/::1797951326
@@ -9,7 +9,17 @@ godot_super-wakatime.gd::GDScript::6277149880384411866::1797951325::0::1::::<>Ed
 plugin.cfg::TextFile::-1::1797951326::0::1::::<><><>0<>0<><>::
 README.md::TextFile::-1::1797951325::0::1::::<><><>0<>0<><>::
 utils.gd::GDScript::5251015809120159908::1797951326::0::1::::<>RefCounted<><>0<>0<><>::
-::res://assets/::1797951364
+::res://animations/::1798789634
+Die.res::Animation::526486840310902530::1798789634::0::1::::<><><>0<>0<><>::
+Idle.res::Animation::8033075540543992674::1798724590::0::1::::<><><>0<>0<><>::
+Punch.res::Animation::4200146989690572097::1798724590::0::1::::<><><>0<>0<><>::
+Walk.res::Animation::8269389702037661956::1798724590::0::1::::<><><>0<>0<><>::
+::res://assets/::1798818516
+atlasaudio-cinematic-adventure-610029.mp3::AudioStreamMP3::1858249200389065670::1798818516::1798818517::1::::<><><>0<>0<>879aa7d15686e7d842ba975e99b3d86c<>res://.godot/imported/atlasaudio-cinematic-adventure-610029.mp3-a974c7a82c01da68f8da98cf84f431fa.mp3str::
+CircusOrnate.ttf::FontFile::5569158159136868573::1798818225::1798818225::1::::<><><>0<>0<>7d72c1cad432efaf88acf1413601fd52<>res://.godot/imported/CircusOrnate.ttf-5256bcb040320c06ef1f758dda19a48b.fontdata::
+gold .png::CompressedTexture2D::4096325767510082340::1798815337::1798815356::1::::<><><>0<>0<>f07bf2f92a324d68cddbd241b8d2f050<>res://.godot/imported/gold .png-e38bf46100ad319dda271e34444b6e08.ctex::
+LowresPixel-Regular.otf::FontFile::6460599846679987672::1798818026::1798818026::1::::<><><>0<>0<>b9a0997f9d171cede37bfb8beaa03bc2<>res://.godot/imported/LowresPixel-Regular.otf-4a8304ef0d81c587a7a58f8a26b186ac.fontdata::
+Pingwin.ttf::FontFile::3613026863011822180::1798815531::1798815531::1::::<><><>0<>0<>3820978b7fefdf268566ed6b9e1fa0c5<>res://.godot/imported/Pingwin.ttf-94fbc995522b3954573ac43f0f9f8785.fontdata::
 ::res://Assets Pack/::1798385864
 grass.glb::PackedScene::2441765317480060169::1798027120::1798385864::1::::<><><>0<>0<>52c982947e8bcfc30a9ae43f5cf16e03<>res://.godot/imported/grass.glb-5411f00294ca052ef99a06da787f25ec.scn::uid://eepb67gesg5f::::res://model/grass.res
 pinetree.glb::PackedScene::1395319963772723832::1798027120::1798027192::1::::<><><>0<>0<>043a673a470c1ea8d68c47a7f59b3120<>res://.godot/imported/pinetree.glb-0e2f9a943acf8f551f9fb09883a2505e.scn::uid://brmtct2dii03y::::res://Assets Pack/pinetree_pine.png
@@ -45,11 +55,15 @@ storage.glb::PackedScene::2059045142773182488::1798027120::1798027192::1::::<><>
 torch.glb::PackedScene::2167539494940360449::1798027120::1798027192::1::::<><><>0<>0<>4200859bdad91db016f9a8ff016dac13<>res://.godot/imported/torch.glb-53d215dec826654f8be2581ece3a84e7.scn::
 ::res://model/::1798385864
 grass.res::ArrayMesh::289927104190039593::1798385864::0::1::::<><><>0<>0<><>::
-::res://scenes/::1798641980
-enemy.tscn::PackedScene::4817541227396887328::1798641980::0::1::::<><><>0<>0<><>::uid://c3ynhlg3qx3id::::res://Assets Pack/enemy/GobelinCavity.png<>uid://dekp01c434gca::::res://scripts/enemy.gd<>uid://c8wpgkkgaa8vd::::res://Assets Pack/enemy/GobelinNormals.png<>uid://dyao0karda8ba::::res://Assets Pack/enemy/GobelinColors.png
-player.tscn::PackedScene::9057244599819209470::1798639023::0::1::::<><><>0<>0<><>::uid://bdqlhgibu46il::::res://scripts/player.gd<>uid://bm0c4c5rn8d3u::::res://Assets Pack/Sword.glb<>uid://bx7vn26rcm3ly::::res://Assets Pack/sprites/healthbarbacunder.png<>uid://t84luty6hoe7::::res://Assets Pack/sprites/healthbarover.png
+::res://scenes/::1798818412
+enemy.tscn::PackedScene::4817541227396887328::1798817461::0::1::::<><><>0<>0<><>::uid://c3ynhlg3qx3id::::res://Assets Pack/enemy/GobelinCavity.png<>uid://dekp01c434gca::::res://scripts/enemy.gd<>uid://c8wpgkkgaa8vd::::res://Assets Pack/enemy/GobelinNormals.png<>uid://dyao0karda8ba::::res://Assets Pack/enemy/GobelinColors.png<>uid://hrbfqrjol2hq::::res://animations/Die.res<>uid://dmpjt0cgyg1ec::::res://animations/Idle.res<>uid://b03t2pg8mm7ll::::res://animations/Punch.res<>uid://dp20v1dgrgka3::::res://animations/Walk.res
+player.tscn::PackedScene::9057244599819209470::1798817750::0::1::::<><><>0<>0<><>::uid://bdqlhgibu46il::::res://scripts/player.gd<>uid://bm0c4c5rn8d3u::::res://Assets Pack/Sword.glb<>uid://bx7vn26rcm3ly::::res://Assets Pack/sprites/healthbarbacunder.png<>uid://t84luty6hoe7::::res://Assets Pack/sprites/healthbarover.png<>uid://brqga3npytdiq::::res://assets/Pingwin.ttf
+node_2d.tscn::PackedScene::601877737392327552::1798818412::0::1::::<><><>0<>0<><>::uid://bch3d6635p1jf::::res://scripts/color_rect.gd<>uid://cybteuyoh0vee::::res://assets/LowresPixel-Regular.otf<>uid://cll0hryx73rvp::::res://assets/CircusOrnate.ttf
+spawner.tscn::PackedScene::2200124603487137474::1798814028::0::1::::<><><>0<>0<><>::uid://qc084tnnpp7k::::res://scripts/spawner.gd<>uid://cavwg2nh5ci8o::::res://scenes/enemy.tscn
 tree.tscn::PackedScene::5504344052932518317::1798031060::0::1::::<><><>0<>0<><>::uid://t45ylvqpxdae::::res://Assets Pack/pinetree.glb
-world.tscn::PackedScene::2543960201664859489::1798636279::0::1::::<><><>0<>0<><>::uid://eepb67gesg5f::::res://model/grass.res<>uid://d2bnq3spgry35::::res://scenes/player.tscn<>uid://h0xm530ktrgf::::res://Assets Pack/tavern.glb<>uid://cjr4n2p4kve6e::::res://Assets Pack/CliffProps/cliffProps1.glb<>uid://q4sqsvmv26gf::::res://Assets Pack/CliffProps/cliffProps2.glb<>uid://dmpnyq1bdupbs::::res://Assets Pack/CliffProps/cliffProps3.glb<>uid://2isdssgkfub7::::res://Assets Pack/CliffProps/cliffProps4.glb<>uid://dbwri0qanx6ba::::res://Assets Pack/CliffProps/cliffProps5.glb<>uid://ckol0ifuqe2of::::res://scenes/tree.tscn
-::res://scripts/::1798641980
-enemy.gd::GDScript::7461617972964053924::1798641980::0::1::::<>CharacterBody3D<><>0<>0<><>::
-player.gd::GDScript::2630697973721794271::1798639023::0::1::::<>CharacterBody3D<><>0<>0<><>::
+world.tscn::PackedScene::2543960201664859489::1798817525::0::1::::<><><>0<>0<><>::uid://eepb67gesg5f::::res://model/grass.res<>uid://d2bnq3spgry35::::res://scenes/player.tscn<>uid://h0xm530ktrgf::::res://Assets Pack/tavern.glb<>uid://6l0y31p5gsak::::res://scenes/spawner.tscn<>uid://cjr4n2p4kve6e::::res://Assets Pack/CliffProps/cliffProps1.glb<>uid://q4sqsvmv26gf::::res://Assets Pack/CliffProps/cliffProps2.glb<>uid://dmpnyq1bdupbs::::res://Assets Pack/CliffProps/cliffProps3.glb<>uid://2isdssgkfub7::::res://Assets Pack/CliffProps/cliffProps4.glb<>uid://dbwri0qanx6ba::::res://Assets Pack/CliffProps/cliffProps5.glb<>uid://ckol0ifuqe2of::::res://scenes/tree.tscn<>uid://bymj5fjebjq3u::::res://assets/gold .png
+::res://scripts/::1798818412
+enemy.gd::GDScript::7461617972964053924::1798814528::0::1::::<>CharacterBody3D<><>0<>0<><>::
+player.gd::GDScript::2630697973721794271::1798817718::0::1::::<>CharacterBody3D<><>0<>0<><>::
+color_rect.gd::GDScript::2542956125852453175::1798818412::0::1::::<>ColorRect<><>0<>0<><>::
+spawner.gd::GDScript::1128728662871739822::1798814028::0::1::::<>Node3D<><>0<>0<><>::
