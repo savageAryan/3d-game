@@ -17,7 +17,8 @@ If Windows Defender displays a security warning, you may need to select **More i
 - [ITCH](https://itch.io/) A Platform to Share Your Games and assets free of cost, and explore games from thousands of developers,this release is also Shared Through Itch
 ## Big Thanks to:
 * [@Rikikiz's YT Channel](https://www.youtube.com/@Rikikiz) for free awesome tutorial playlist
+## Developer notes
+This game is my first 3d game it's rough but i learnt a lot during the making and am full of new 3d game ideas, and want to make more 3d games now
 <img width="1152" height="653" alt="image" src="https://github.com/user-attachments/assets/19e799c9-091e-4589-bcb2-eacc39469363" />
 <img width="1140" height="638" alt="image" src="https://github.com/user-attachments/assets/4696490b-b6fa-41b4-81cc-b11be21113a5" />
-## Developer notes:
-This game is my first 3d game it's rough but i learnt a lot during the making and am full of new 3d game ideas, and want to make more 3d games now
+
