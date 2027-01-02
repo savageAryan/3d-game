@@ -12,4 +12,3 @@ NavigationRegion3D
 CharacterBody3D
 TextureProgressBar
 AnimationPlayer
-Node3D

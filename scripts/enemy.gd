@@ -1,6 +1,8 @@
 extends CharacterBody3D
 @onready var navigation_agent_3d: NavigationAgent3D = $NavigationAgent3D
 @onready var animation_player: AnimationPlayer = $GobelinExport/AnimationPlayer
+@onready var dealdamageaudio: AudioStreamPlayer = $dealdamageaudio
+@onready var hurtaudio: AudioStreamPlayer = $hurtaudio
 
 enum states{chasing, dying, walking, idel, attacking}
 var state = states.idel
@@ -54,6 +56,7 @@ func attacking():
 	velocity = Vector3(0,velocity.y,0)
 	animation_player.play("Punch")
 func dealdamage():
+	dealdamageaudio.play()
 	target.current_health -= damage
 func loot():
 	target.gold += 10

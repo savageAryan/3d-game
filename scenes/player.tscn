@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://bx7vn26rcm3ly" path="res://Assets Pack/sprites/healthbarbacunder.png" id="3_dqkch"]
 [ext_resource type="Texture2D" uid="uid://t84luty6hoe7" path="res://Assets Pack/sprites/healthbarover.png" id="4_qlg0r"]
 [ext_resource type="FontFile" uid="uid://brqga3npytdiq" path="res://assets/Pingwin.ttf" id="5_qlg0r"]
+[ext_resource type="AudioStream" uid="uid://dl01dtg5garjt" path="res://assets/freesound_community-grunt2-85989.mp3" id="6_tuyoq"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_ecnma"]
 radius = 0.4
@@ -143,9 +144,12 @@ tracks/2/path = NodePath(".")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0.16666667),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0, 0.16666667),
+"transitions": PackedFloat32Array(1, 1),
 "values": [{
+"args": [],
+"method": &"playeraudio"
+}, {
 "args": [],
 "method": &"deal_damage"
 }]
@@ -197,7 +201,7 @@ offset_right = 265.0
 offset_bottom = 57.0
 max_value = 50.0
 page = 6.145
-value = 50.0
+value = 43.855000000000004
 rounded = true
 allow_greater = true
 allow_lesser = true
@@ -228,6 +232,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8199, 0, -1.3085597)
 [node name="CollisionShape3D" type="CollisionShape3D" parent="attackzone" unique_id=2081644369]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8686562, 0.18023682, 0.020751953)
 shape = SubResource("BoxShape3D_dqkch")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1340712447]
+stream = ExtResource("6_tuyoq")
+volume_db = -15.737
+pitch_scale = 0.79
+
+[node name="enemyhurt" type="AudioStreamPlayer" parent="." unique_id=770693077]
+stream = ExtResource("6_tuyoq")
+volume_db = -15.737
+pitch_scale = 2.08
 
 [connection signal="body_entered" from="attackzone" to="." method="_on_attackzone_body_entered"]
 [connection signal="body_exited" from="attackzone" to="." method="_on_attackzone_body_exited"]

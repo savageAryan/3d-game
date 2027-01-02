@@ -5,6 +5,7 @@ extends CharacterBody3D
 @onready var healthbar: TextureProgressBar = $hud/healthbar
 @onready var hp: Label = $hud/hp
 @onready var color_rect: ColorRect = $"../CanvasLayer/ColorRect"
+@onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer
 @onready var goldlabel: Label = $hud/goldlabel
 var current_health = 50.0
 var gold = 20
@@ -12,14 +13,17 @@ const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
 var target = []
 var damage = 10
+@onready var enemyhurt: AudioStreamPlayer = $enemyhurt
+
 var senstivity = 0.003
 func die():
 	color_rect.visible = true
 	var die_tween = get_tree().create_tween()
 	die_tween.tween_property(color_rect,"modulate",Color(0.78, 0.0, 0.0, 0.722),4)
 	animation_player.play("die")
-func player():
-	pass
+	self.set_physics_process(false)
+func playeraudio():
+	audio_stream_player.play()
 func _process(delta: float) -> void:
 	if current_health <= 0:
 		die()
@@ -36,6 +40,7 @@ func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 func attack():
 	if Input.is_action_just_pressed("leftclick"):
+		
 		animation_player.play("swordswing")
 func _unhandled_input(event: InputEvent) -> void:
 	if Input.is_action_just_pressed("f5"):
@@ -50,8 +55,10 @@ func _unhandled_input(event: InputEvent) -> void:
 		camera_3d.rotate_x(-event.relative.y * senstivity)
 		camera_3d.rotation.x = clamp(camera_3d.rotation.x, deg_to_rad(-60), deg_to_rad(70))
 func deal_damage():
+	
 	print("hit")
 	for enemies in target:
+		enemyhurt.play()
 		var direction = (enemies.global_position - global_position).normalized()
 		print(direction)
 		enemies.velocity.x += 20 * (-direction.x)

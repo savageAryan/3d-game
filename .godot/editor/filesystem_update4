@@ -1,9 +1,4 @@
-res://scripts/spawner.gd
-res://scenes/spawner.tscn
-res://scenes/world.tscn
-res://scripts/enemy.gd
 res://scenes/player.tscn
-res://scenes/node_2d.tscn
 res://scripts/player.gd
 res://scenes/enemy.tscn
-res://scripts/color_rect.gd
+res://scripts/enemy.gd
